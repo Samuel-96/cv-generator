@@ -6,7 +6,7 @@ const date = new Date().getFullYear();
 export default function Footer() {
     return (
         <footer className="footer">
-            <p>© {date} Samuel-96. Todos los derechos reservados.</p>
+            <p>© 2027. Samuel-96. Todos los derechos reservados.</p>
 
             <a
                 href="https://github.com/Samuel-96"
